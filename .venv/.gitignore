@@ -1,0 +1,17 @@
+# Backend
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Frontend
+node_modules/
+dist/
+
+# Database
+*.db
+*.sqlite3
+
+# VS Code
+.vscode/
+
