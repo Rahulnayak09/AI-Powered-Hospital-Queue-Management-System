@@ -19,6 +19,10 @@ An intelligent, real-time hospital management platform that combines AI-powered 
 - Python 3.10+
 
 ### Installation
+project output
+
+<img width="1917" height="861" alt="Screenshot 2026-07-24 142252" src="https://github.com/user-attachments/assets/e5f750b3-5fbe-4583-87fc-5f4037ae05e0" />
+
 
 ```bash
 # Clone the repository
